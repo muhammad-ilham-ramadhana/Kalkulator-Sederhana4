@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kalkulator Sederhana</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="calculator-container">
+        <h1 class="title">Kalkulator Sederhana</h1>
+        
+        <div class="input-group">
+            <label class="input-label">Angka Pertama</label>
+            <input type="text" id="angka1" class="input-field" placeholder="Masukkan angka pertama">
+        </div>
+        
+        <div class="input-group">
+            <label class="input-label">Angka Kedua</label>
+            <input type="text" id="angka2" class="input-field" placeholder="Masukkan angka kedua">
+        </div>
+        
+        <div class="operator-group">
+            <button class="operator-btn" data-operator="+">+</button>
+            <button class="operator-btn" data-operator="-">-</button>
+            <button class="operator-btn" data-operator="*">×</button>
+            <button class="operator-btn" data-operator="/">:</button>
+        </div>
+        
+        <div class="result-section" id="result-section">
+            <div class="result-label">Hasil</div>
+            <div class="result-value" id="hasil">0</div>
+        </div>
+        
+        <div class="error-container" id="error-container">
+            <table class="error-table">
+                <tr>
+                    <td>input tidak valid. Harap masukkan angka yang benar.</td>
+                </tr>
+            </table>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
